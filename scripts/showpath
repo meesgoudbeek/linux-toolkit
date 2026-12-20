@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+# Display each PATH directory on a separate line
+echo "${PATH//:/$'\n'}"
